@@ -1,0 +1,1 @@
+Our goal for our first week is to connect our raspberry pi to a monitor and write basic code for a pong game. 
