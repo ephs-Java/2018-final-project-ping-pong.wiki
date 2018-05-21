@@ -1,0 +1,1 @@
+Our goal for this week is to get our paddles to move with arrows and have a functioning game
